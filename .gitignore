@@ -1,0 +1,17 @@
+# Build and IDE artifacts
+bin/
+obj/
+.vs/
+TestResults/
+*.user
+*.suo
+
+# Runtime logs and local auth state
+*.log
+.auth/
+auth/
+playwright/auth/
+
+# OS files
+Thumbs.db
+.DS_Store
